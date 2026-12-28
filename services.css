@@ -1,0 +1,22 @@
+/* Services page. Header and footer come from style.css */
+#nav a[aria-current]{color:var(--gold);border-color:var(--gold)}
+.hero{min-height:60vh;display:grid;align-items:center;text-align:center;color:var(--cream);padding-block:4rem;
+ background:linear-gradient(#0c2142b3,#0c2142d9),url(images/services-banner.jpg) center/cover,url(images/banner.svg) center/cover var(--navy)}
+.hero .wrap{animation:rise 1s both}
+.hero p{font-size:1.3rem;color:var(--light)}
+.index{background:#efe7d6;gap:.6rem;padding:1rem 4%}
+.index a{border:1px solid var(--gold);padding:.35rem 1rem;font-size:.95rem}
+.index a:hover,.index a.active{background:var(--navy);color:var(--cream);border-color:var(--navy)}
+.service{display:grid;grid-template-columns:5fr 6fr;gap:3.5rem;align-items:start;padding-block:4.5rem;border-bottom:1px solid #a67f3c66;scroll-margin-top:110px}
+.service>img{width:100%;aspect-ratio:4/5;object-fit:cover;box-shadow:20px 20px 0 var(--gold)}
+.service:nth-child(even)>img{order:2;box-shadow:-20px 20px 0 var(--navy)}
+.service:nth-child(even){grid-template-columns:6fr 5fr}
+.service h3{color:#80602a;margin-top:.5rem}
+.info ul{display:grid;grid-template-columns:1fr 1fr;gap:0 1.5rem;margin:1.2rem 0;list-style:square}
+.info li::marker{color:var(--gold)}
+.info details{margin-bottom:1.5rem;border-top:1px solid #a67f3c66}
+@media(max-width:820px){
+ .service,.service:nth-child(even){grid-template-columns:1fr;gap:2.5rem;padding-block:3rem}
+ .service>img,.service:nth-child(even)>img{order:0;aspect-ratio:4/3;box-shadow:10px 10px 0 var(--gold)}
+ .info ul{grid-template-columns:1fr}
+}

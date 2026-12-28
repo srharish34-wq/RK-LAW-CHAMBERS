@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Our Approach | Rooted in Law. Guided by Justice.</title>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="approach.css">
+</head>
+<body>
+<header id="top">
+ <div class="bar">
+  <a class="brand" href="index.html"><img src="images/logo.png" alt="RK Legal Chambers logo"><span>RK Legal Chambers</span></a>
+  <nav id="nav"><a href="index.html">Home</a><a href="about.html">About Us</a><a href="services.html">Our Services</a><a href="approach.html" aria-current="page">Our Approach</a><a href="news.html">News & Stories</a><a href="contact.html">Contact Us</a></nav>
+  <button class="btn" data-open>Enquiry Form</button>
+  <button id="menu" aria-expanded="false">Menu</button>
+ </div>
+</header>
+
+<main>
+<section class="hero"><div class="wrap"><h1>The right legal perspective begins with the right questions.</h1><p>Four steps, from your circumstances to due process.</p></div></section>
+<section class="wrap pad"><ol class="timeline"><span class="progress" aria-hidden="true"></span><li class="step"><span class="num">1</span><img class="reveal" src="images/step-facts.jpg" alt="Understanding the facts" onerror="this.onerror=null;this.src='images/documents.svg'"><div class="reveal"><h2>Understanding the facts</h2><p>Every legal matter begins with its own circumstances. Establishing the relevant facts is essential to understanding the issues involved.</p><ul><li>What happened, and when</li><li>Who is involved</li><li>Which documents exist</li></ul></div></li><li class="step"><span class="num">2</span><img class="reveal" src="images/step-law.jpg" alt="Examining the law" onerror="this.onerror=null;this.src='images/drafting.svg'"><div class="reveal"><h2>Examining the law</h2><p>Applicable statutes, judicial precedents, procedural requirements and available remedies form the foundation of legal analysis.</p><ul><li>Statutes</li><li>Judicial precedents</li><li>Available remedies</li></ul></div></li><li class="step"><span class="num">3</span><img class="reveal" src="images/step-options.jpg" alt="Considering the options" onerror="this.onerror=null;this.src='images/adr.svg'"><div class="reveal"><h2>Considering the options</h2><p>The nature of the dispute decides which lawful remedies may be relevant.</p><ul><li>Litigation</li><li>Negotiation</li><li>Mediation</li><li>Arbitration</li></ul></div></li><li class="step"><span class="num">4</span><img class="reveal" src="images/step-process.jpg" alt="Following due process" onerror="this.onerror=null;this.src='images/civil.svg'"><div class="reveal"><h2>Following due process</h2><p>Legal proceedings require close attention to procedure.</p><ul><li>Jurisdiction</li><li>Limitation periods</li><li>Documentation and evidence</li><li>Procedural obligations</li></ul></div></li></ol></section>
+<section class="story pad"><div class="wrap reveal"><h2>Every case is different.</h2><p>Differences in facts, documentation, jurisdiction and applicable law may influence the available remedies. That is why legal advice must be grounded in the circumstances of each matter.</p></div></section>
+<section class="cta pad"><div class="wrap reveal"><h2>Start with the facts of your matter.</h2><button class="btn" data-open>Send an enquiry</button></div></section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <p class="motto">Rooted in Law. Guided by Justice.</p>
+  <nav><a href="index.html">Home</a><a href="about.html">About Us</a><a href="services.html">Our Services</a><a href="approach.html">Our Approach</a><a href="news.html">News & Stories</a><a href="contact.html">Contact Us</a></nav>
+  <p><a href="privacy.html">Privacy Policy</a> <a href="terms.html">Terms of Use</a> <a href="disclaimer.html">Disclaimer</a></p>
+  <p>Content on this website is for general information and is not legal advice.</p>
+  <p>© <span id="year"></span> RK Legal Chambers. All Rights Reserved.</p>
+ </div>
+</footer>
+
+<dialog id="enquiry">
+ <form id="form">
+  <h2>General enquiry</h2>
+  <label>Full name<input name="Name" required></label>
+  <label>Email address<input type="email" name="Email" required></label>
+  <label>Contact number<input type="tel" name="Phone" required></label>
+  <label>Nature of enquiry<select name="Nature"><option>General Information</option><option>Areas of Practice</option><option>Office Location</option><option>Existing Matter</option><option>Other Enquiry</option></select></label>
+  <label>Message<textarea name="Message" rows="3" required></textarea></label>
+  <button class="btn">Submit Enquiry</button>
+  <button type="button" class="close" aria-label="Close">×</button>
+ </form>
+</dialog>
+<script src="script.js"></script>
+<script src="approach.js"></script>
+</body>
+</html>

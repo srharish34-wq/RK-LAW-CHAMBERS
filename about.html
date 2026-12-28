@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About Us | Rooted in Law. Guided by Justice.</title>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="about.css">
+</head>
+<body>
+<header id="top">
+ <div class="bar">
+  <a class="brand" href="index.html"><img src="images/logo.png" alt="RK Legal Chambers logo"><span>RK Legal Chambers</span></a>
+  <nav id="nav"><a href="index.html">Home</a><a href="about.html" aria-current="page">About Us</a><a href="services.html">Our Services</a><a href="approach.html">Our Approach</a><a href="news.html">News & Stories</a><a href="contact.html">Contact Us</a></nav>
+  <button class="btn" data-open>Enquiry Form</button>
+  <button id="menu" aria-expanded="false">Menu</button>
+ </div>
+</header>
+
+<main>
+<section class="about-hero">
+ <div class="wrap"><h1>Beyond Legal Provisions. Understanding Real-Life Concerns.</h1><p>The law touches almost every aspect of our lives.</p></div>
+</section>
+
+<section class="wrap split pad">
+ <div class="reveal"><h2>Who we are</h2>
+  <p>The law influences how we acquire property, enter into agreements, conduct business, resolve disputes, protect individual rights and fulfil our responsibilities. Yet navigating the legal system can often feel overwhelming.</p>
+  <p>RK Legal Chambers is a legal practice focused on examining legal questions through the principles, statutes and procedures governing the Indian judicial system.</p></div>
+ <div class="frame reveal"><img src="images/documents.jpg" alt="Legal documents"></div>
+</section>
+
+<section class="story pad">
+ <div class="wrap reveal"><h2>Guidance needs more than the applicable law.</h2>
+ <p>It requires an understanding of the facts, the people involved and the potential implications of each legal decision. Whether the matter is civil, criminal, property, matrimonial or commercial, the starting point is the same: understanding the legal position with clarity and objectivity.</p></div>
+</section>
+
+<section class="wrap split pad">
+ <div class="reveal"><h2>Law is built on principles. Legal decisions are built on understanding.</h2><p>Understanding the law is the first step towards navigating it responsibly.</p></div>
+ <ol class="questions"><li class="reveal">What does the law provide?</li><li class="reveal">What rights and obligations arise from the circumstances?</li><li class="reveal">What documents and evidence are relevant?</li><li class="reveal">Which legal remedies are available?</li><li class="reveal">What procedures must be followed?</li></ol>
+</section>
+
+<section class="vision pad">
+ <div class="wrap reveal"><h2>A legal practice grounded in integrity and justice.</h2>
+ <p>Our vision is to uphold the principles of ethical legal practice while contributing to a clearer understanding of legal rights, responsibilities and remedies within the Indian legal system.</p></div>
+</section>
+
+<section class="wrap pad mission">
+ <h2 class="reveal">Understanding the law. Respecting the process.</h2>
+ <p>Our mission is guided by five essential commitments.</p>
+ <div class="tabs" role="tablist"><button role="tab" aria-selected="true" data-text="To explain legal principles, procedures and implications in language that can be understood.">Clarity</button><button role="tab" aria-selected="false" data-text="To uphold honesty, transparency and professional responsibility.">Integrity</button><button role="tab" aria-selected="false" data-text="To respect the sensitive nature of legal matters and client communications.">Confidentiality</button><button role="tab" aria-selected="false" data-text="To approach legal questions through careful examination of facts, documents and applicable law.">Diligence</button><button role="tab" aria-selected="false" data-text="To uphold the rule of law, due process and the principles underlying India's judicial system.">Respect for Justice</button></div>
+ <p id="panel" role="tabpanel" aria-live="polite">To explain legal principles, procedures and implications in language that can be understood.</p>
+</section>
+
+<section class="wrap pad">
+ <h2 class="reveal">Every case is different. The law demands careful attention.</h2>
+ <div class="matters"><figure class="reveal"><img src="images/property.jpg" alt="Property"><figcaption><h3>Property</h3><p>A dispute between family members differs from a commercial disagreement between businesses.</p></figcaption></figure><figure class="reveal"><img src="images/family.jpg" alt="Matrimonial"><figcaption><h3>Matrimonial</h3><p>These matters involve considerations distinct from those in criminal proceedings.</p></figcaption></figure><figure class="reveal"><img src="images/business.jpg" alt="Commercial"><figcaption><h3>Commercial</h3><p>Facts, documents and jurisdiction may influence the available remedies.</p></figcaption></figure></div>
+</section>
+
+<section class="cta pad">
+ <div class="wrap reveal"><h2>Legal advice must be grounded in your circumstances.</h2><button class="btn" data-open>Send an enquiry</button></div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <p class="motto">Rooted in Law. Guided by Justice.</p>
+  <nav><a href="index.html">Home</a><a href="about.html">About Us</a><a href="services.html">Our Services</a><a href="approach.html">Our Approach</a><a href="news.html">News & Stories</a><a href="contact.html">Contact Us</a></nav>
+  <p><a href="privacy.html">Privacy Policy</a> <a href="terms.html">Terms of Use</a> <a href="disclaimer.html">Disclaimer</a></p>
+  <p>Content on this website is for general information and is not legal advice.</p>
+  <p>© <span id="year"></span> RK Legal Chambers. All Rights Reserved.</p>
+ </div>
+</footer>
+
+<dialog id="enquiry">
+ <form id="form">
+  <h2>General enquiry</h2>
+  <label>Full name<input name="Name" required></label>
+  <label>Email address<input type="email" name="Email" required></label>
+  <label>Contact number<input type="tel" name="Phone" required></label>
+  <label>Nature of enquiry<select name="Nature"><option>General Information</option><option>Areas of Practice</option><option>Office Location</option><option>Existing Matter</option><option>Other Enquiry</option></select></label>
+  <label>Message<textarea name="Message" rows="3" required></textarea></label>
+  <button class="btn">Submit Enquiry</button>
+  <button type="button" class="close" aria-label="Close">×</button>
+ </form>
+</dialog>
+<script src="script.js"></script>
+<script src="about.js"></script>
+</body>
+</html>

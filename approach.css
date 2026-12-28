@@ -1,0 +1,21 @@
+/* Our Approach page. Header and footer come from style.css */
+#nav a[aria-current]{color:var(--gold);border-color:var(--gold)}
+.hero{min-height:65vh;display:grid;align-items:center;text-align:center;color:var(--cream);padding-block:4rem;border-bottom:5px solid var(--gold);
+ background:linear-gradient(#0c2142b3,#0c2142e6),url(images/approach-banner.jpg) center/cover,url(images/banner.svg) center/cover var(--navy)}
+.hero .wrap{max-width:860px;animation:rise 1s both}
+.hero p{font-size:1.3rem;color:var(--light)}
+.timeline{position:relative;list-style:none}
+.wrap .timeline>li{margin:0}
+.timeline::before,.progress{content:"";position:absolute;left:27px;top:0;width:3px;height:100%;background:#a67f3c33}
+.progress{background:var(--gold);transform:scaleY(0);transform-origin:top}
+.timeline .step{display:grid;grid-template-columns:56px 1fr 1fr;gap:2.5rem;align-items:center;padding-block:3rem}
+.num{z-index:1;display:grid;place-items:center;width:56px;height:56px;border-radius:50%;border:2px solid var(--gold);background:var(--cream);font:700 1.3rem 'Libre Caslon Text',serif;transition:.4s}
+.step.on .num{background:var(--navy);color:var(--light);transform:scale(1.15)}
+.step img{width:100%;aspect-ratio:4/3;object-fit:cover;box-shadow:14px 14px 0 var(--navy)}
+.step ul{list-style:square;margin-top:1rem}
+.step li::marker{color:var(--gold)}
+@media(max-width:820px){
+ .timeline .step{grid-template-columns:56px 1fr;gap:1.2rem;align-items:start}
+ .step img,.step>div{grid-column:2}
+ .num{grid-row:span 2}
+}

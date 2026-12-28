@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>News &amp; Stories | Rooted in Law. Guided by Justice.</title>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="news.css">
+</head>
+<body>
+<header id="top">
+ <div class="bar">
+  <a class="brand" href="index.html"><img src="images/logo.png" alt="RK Legal Chambers logo"><span>RK Legal Chambers</span></a>
+  <nav id="nav"><a href="index.html">Home</a><a href="about.html">About Us</a><a href="services.html">Our Services</a><a href="approach.html">Our Approach</a><a href="news.html" aria-current="page">News & Stories</a><a href="contact.html">Contact Us</a></nav>
+  <button class="btn" data-open>Enquiry Form</button>
+  <button id="menu" aria-expanded="false">Menu</button>
+ </div>
+</header>
+
+<main>
+<section class="hero"><div class="wrap"><h1>Law &amp; Perspectives</h1><p>Beyond the headlines. Understanding the law that shapes our lives.</p></div></section>
+<section class="wrap pad">
+<p class="lead">A new legislation, a significant judgment, a change in procedure. This educational section explains legal concepts and developments in Indian law.</p>
+<div class="filters" role="group" aria-label="Filter by category"><button aria-pressed="true">All</button><button aria-pressed="false">Criminal Law</button><button aria-pressed="false">Property Law</button><button aria-pressed="false">Civil Law</button><button aria-pressed="false">Family Law</button><button aria-pressed="false">Corporate Law</button></div>
+<div class="grid"><article class="post reveal" data-cat="Criminal Law"><img src="images/news-criminal.jpg" alt="" onerror="this.onerror=null;this.src='images/criminal.svg'"><div><small>Criminal Law</small><h2>India's new criminal laws: what has changed?</h2><p>Three major criminal statutes came into force on 1 July 2024, subject to specified exceptions.</p><details><summary>Read the overview</summary><p>The Bharatiya Nyaya Sanhita, Bharatiya Nagarik Suraksha Sanhita and Bharatiya Sakshya Adhiniyam changed substantive criminal law, criminal procedure and evidence law.</p></details></div></article><article class="post reveal" data-cat="Property Law"><img src="images/news-property.jpg" alt="" onerror="this.onerror=null;this.src='images/property.svg'"><div><small>Property Law</small><h2>Buying property in India? Understand the documents before you sign.</h2><p>Buying a home or investing in land is a significant financial decision.</p><details><summary>Read the overview</summary><p>Ask whether ownership documents are complete, why title verification matters, and how a sale agreement differs from a registered sale deed.</p></details></div></article><article class="post reveal" data-cat="Civil Law"><img src="images/news-notice.jpg" alt="" onerror="this.onerror=null;this.src='images/documents.svg'"><div><small>Civil Law</small><h2>Received a legal notice? Understand what it means.</h2><p>A legal notice does not necessarily mean that court proceedings have begun.</p><details><summary>Read the overview</summary><p>Its significance depends on the nature of the claim, the applicable law and the circumstances. Understand the allegations and demands it raises.</p></details></div></article><article class="post reveal" data-cat="Family Law"><img src="images/news-divorce.jpg" alt="" onerror="this.onerror=null;this.src='images/family.svg'"><div><small>Family Law</small><h2>Divorce by mutual consent: the legal process in India.</h2><p>Eligible spouses may seek to dissolve a marriage by agreement, subject to applicable law.</p><details><summary>Read the overview</summary><p>The requirements and procedures vary with the matrimonial law that governs the marriage.</p></details></div></article><article class="post reveal" data-cat="Corporate Law"><img src="images/news-business.jpg" alt="" onerror="this.onerror=null;this.src='images/business.svg'"><div><small>Corporate Law</small><h2>Business agreements: why every clause matters.</h2><p>An agreement defines the rights and obligations of the parties.</p><details><summary>Read the overview</summary><p>Payment terms, termination, liability, dispute resolution and governing law can significantly influence a commercial relationship.</p></details></div></article><article class="post reveal" data-cat="Criminal Law"><img src="images/news-bail.jpg" alt="" onerror="this.onerror=null;this.src='images/criminal.svg'"><div><small>Criminal Law</small><h2>Bail and anticipatory bail: understanding the difference.</h2><p>The two serve different purposes within the criminal justice system.</p><details><summary>Read the overview</summary><p>Regular bail concerns release of a person already in custody. Anticipatory bail is sought in apprehension of arrest. The Bharatiya Nagarik Suraksha Sanhita, 2023 contains the governing provisions.</p></details></div></article></div>
+</section>
+<section class="story pad"><div class="wrap reveal"><h2>Legal awareness is the beginning of informed decision-making.</h2><p>These articles are for general educational purposes. They are not legal advice, and their application to any matter depends on the relevant facts and applicable law.</p></div></section>
+<section class="cta pad"><div class="wrap reveal"><h2>Have a question about your own circumstances?</h2><button class="btn" data-open>Send an enquiry</button></div></section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <p class="motto">Rooted in Law. Guided by Justice.</p>
+  <nav><a href="index.html">Home</a><a href="about.html">About Us</a><a href="services.html">Our Services</a><a href="approach.html">Our Approach</a><a href="news.html">News & Stories</a><a href="contact.html">Contact Us</a></nav>
+  <p><a href="privacy.html">Privacy Policy</a> <a href="terms.html">Terms of Use</a> <a href="disclaimer.html">Disclaimer</a></p>
+  <p>Content on this website is for general information and is not legal advice.</p>
+  <p>© <span id="year"></span> RK Legal Chambers. All Rights Reserved.</p>
+ </div>
+</footer>
+
+<dialog id="enquiry">
+ <form id="form">
+  <h2>General enquiry</h2>
+  <label>Full name<input name="Name" required></label>
+  <label>Email address<input type="email" name="Email" required></label>
+  <label>Contact number<input type="tel" name="Phone" required></label>
+  <label>Nature of enquiry<select name="Nature"><option>General Information</option><option>Areas of Practice</option><option>Office Location</option><option>Existing Matter</option><option>Other Enquiry</option></select></label>
+  <label>Message<textarea name="Message" rows="3" required></textarea></label>
+  <button class="btn">Submit Enquiry</button>
+  <button type="button" class="close" aria-label="Close">×</button>
+ </form>
+</dialog>
+<script src="script.js"></script>
+<script src="news.js"></script>
+</body>
+</html>
